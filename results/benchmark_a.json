@@ -1,0 +1,42 @@
+{
+  "input": {
+    "annual_salary": 1800000,
+    "basic_salary": null,
+    "da_included_for_hra": 0,
+    "hra_received": 0,
+    "rent_paid": 0,
+    "metro_city": null,
+    "section_80c": 0,
+    "section_80ccd_1b": 0,
+    "section_80d_self_family": 0,
+    "self_family_senior_citizen": null,
+    "section_80d_parents": 0,
+    "parents_senior_citizens": null,
+    "home_loan_interest_self_occupied": 0,
+    "age": 30,
+    "resident_individual": true,
+    "financial_year": "2024-25"
+  },
+  "repetitions": 10,
+  "implementations": {
+    "hand_coded": {
+      "p50_ms": 0.134,
+      "p95_ms": 0.305,
+      "deterministic": true,
+      "cost_per_1000_requests_usd": 0,
+      "accuracy_vs_hand_coded": true
+    },
+    "compiled_rules": {
+      "p50_ms": 1.004,
+      "p95_ms": 1.211,
+      "deterministic": true,
+      "cost_per_1000_requests_usd": 0,
+      "accuracy_vs_hand_coded": true
+    },
+    "query_time_llm": {
+      "status": "not_run",
+      "reason": "Set GEMINI_API_KEY in .env to run the Gemini query-time experiment"
+    }
+  },
+  "ruleset_sha256": "bde6c8c5687f24f5348d1e42af4f733d6ab2b4ca08f602d50df1185c62a40aba"
+}

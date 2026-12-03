@@ -1,0 +1,129 @@
+{
+  "financial_year": "2025-26",
+  "review_status": "test_fixture",
+  "reviewed_by": "not legally approved; generated from repository rule configuration",
+  "source_clauses": [
+    "115BAC",
+    "87A",
+    "10(13A)",
+    "16(ia)",
+    "80C",
+    "80CCD(1B)",
+    "80D",
+    "24(b)",
+    "2(11A)"
+  ],
+  "source_urls": [
+    "https://www.indiabudget.gov.in/budget2024-25/doc/Finance_Bill.pdf",
+    "https://www.indiabudget.gov.in/budget2025-26/doc/Finance_Bill.pdf",
+    "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-3"
+  ],
+  "rule_parameters": {
+    "old_slabs_general": [
+      {
+        "upper": 250000,
+        "rate": 0
+      },
+      {
+        "upper": 500000,
+        "rate": 500
+      },
+      {
+        "upper": 1000000,
+        "rate": 2000
+      },
+      {
+        "upper": null,
+        "rate": 3000
+      }
+    ],
+    "old_slabs_senior": [
+      {
+        "upper": 300000,
+        "rate": 0
+      },
+      {
+        "upper": 500000,
+        "rate": 500
+      },
+      {
+        "upper": 1000000,
+        "rate": 2000
+      },
+      {
+        "upper": null,
+        "rate": 3000
+      }
+    ],
+    "old_slabs_super_senior": [
+      {
+        "upper": 500000,
+        "rate": 0
+      },
+      {
+        "upper": 1000000,
+        "rate": 2000
+      },
+      {
+        "upper": null,
+        "rate": 3000
+      }
+    ],
+    "new_slabs": [
+      {
+        "upper": 400000,
+        "rate": 0
+      },
+      {
+        "upper": 800000,
+        "rate": 500
+      },
+      {
+        "upper": 1200000,
+        "rate": 1000
+      },
+      {
+        "upper": 1600000,
+        "rate": 1500
+      },
+      {
+        "upper": 2000000,
+        "rate": 2000
+      },
+      {
+        "upper": 2400000,
+        "rate": 2500
+      },
+      {
+        "upper": null,
+        "rate": 3000
+      }
+    ],
+    "standard_old": 50000,
+    "standard_new": 75000,
+    "rebate_old_limit": 500000,
+    "rebate_old_max": 12500,
+    "rebate_new_limit": 1200000,
+    "rebate_new_max": 60000,
+    "surcharge_thresholds": [
+      [
+        5000000,
+        1000
+      ],
+      [
+        10000000,
+        1500
+      ],
+      [
+        20000000,
+        2500
+      ],
+      [
+        50000000,
+        2500
+      ]
+    ],
+    "max_surcharge_new": 2500,
+    "cess_bp": 400
+  }
+}

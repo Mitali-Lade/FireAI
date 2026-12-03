@@ -1,0 +1,4802 @@
+[
+  {
+    "case_id": "2024-25-001",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 350000,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 175000,
+      "hra_received": 58333,
+      "rent_paid": 43750,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 200,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-002",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 393117,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-003",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 436234,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-004",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 479351,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 239675,
+      "hra_received": 79891,
+      "rent_paid": 59918,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-005",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 522468,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-006",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 565585,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-007",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 608702,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 304351,
+      "hra_received": 101450,
+      "rent_paid": 76087,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-008",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 651819,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-009",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 694936,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 38990,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2024-25-010",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 738053,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 369026,
+      "hra_received": 123008,
+      "rent_paid": 92256,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 5860,
+      "new": 18880
+    }
+  },
+  {
+    "case_id": "2024-25-011",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 781170,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 6420
+    }
+  },
+  {
+    "case_id": "2024-25-012",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 824287,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 25930
+    }
+  },
+  {
+    "case_id": "2024-25-013",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 867404,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 433702,
+      "hra_received": 144567,
+      "rent_paid": 108425,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 61330,
+      "new": 30410
+    }
+  },
+  {
+    "case_id": "2024-25-014",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 910521,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 42230,
+      "new": 34890
+    }
+  },
+  {
+    "case_id": "2024-25-015",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 953638,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 39380
+    }
+  },
+  {
+    "case_id": "2024-25-016",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 996755,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 498377,
+      "hra_received": 166125,
+      "rent_paid": 124594,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 43860
+    }
+  },
+  {
+    "case_id": "2024-25-017",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1039872,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 108130,
+      "new": 48350
+    }
+  },
+  {
+    "case_id": "2024-25-018",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1082989,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 65100,
+      "new": 53250
+    }
+  },
+  {
+    "case_id": "2024-25-019",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1126106,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 563053,
+      "hra_received": 187684,
+      "rent_paid": 140763,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 21660,
+      "new": 59970
+    }
+  },
+  {
+    "case_id": "2024-25-020",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1169223,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 48200,
+      "new": 66700
+    }
+  },
+  {
+    "case_id": "2024-25-021",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1212340,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 161410,
+      "new": 73430
+    }
+  },
+  {
+    "case_id": "2024-25-022",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1255457,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 627728,
+      "hra_received": 209242,
+      "rent_paid": 156932,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 91790,
+      "new": 80150
+    }
+  },
+  {
+    "case_id": "2024-25-023",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1298574,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 71460,
+      "new": 88100
+    }
+  },
+  {
+    "case_id": "2024-25-024",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1341691,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 71070,
+      "new": 97070
+    }
+  },
+  {
+    "case_id": "2024-25-025",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1384808,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 692404,
+      "hra_received": 230801,
+      "rent_paid": 173101,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 182820,
+      "new": 106040
+    }
+  },
+  {
+    "case_id": "2024-25-026",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1427925,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 166270,
+      "new": 115010
+    }
+  },
+  {
+    "case_id": "2024-25-027",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1471042,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 110980,
+      "new": 123980
+    }
+  },
+  {
+    "case_id": "2024-25-028",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1514159,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 757079,
+      "hra_received": 252359,
+      "rent_paid": 189269,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 93730,
+      "new": 132950
+    }
+  },
+  {
+    "case_id": "2024-25-029",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1557276,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 266430,
+      "new": 141910
+    }
+  },
+  {
+    "case_id": "2024-25-030",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1600393,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 207080,
+      "new": 153520
+    }
+  },
+  {
+    "case_id": "2024-25-031",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1643510,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 821755,
+      "hra_received": 273918,
+      "rent_paid": 205438,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 123320,
+      "new": 166980
+    }
+  },
+  {
+    "case_id": "2024-25-032",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1686627,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 175230,
+      "new": 180430
+    }
+  },
+  {
+    "case_id": "2024-25-033",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1729744,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 322840,
+      "new": 193880
+    }
+  },
+  {
+    "case_id": "2024-25-034",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1772861,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 886430,
+      "hra_received": 295476,
+      "rent_paid": 221607,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 229810,
+      "new": 207330
+    }
+  },
+  {
+    "case_id": "2024-25-035",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1815978,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 211430,
+      "new": 220790
+    }
+  },
+  {
+    "case_id": "2024-25-036",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1859095,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 216040,
+      "new": 234240
+    }
+  },
+  {
+    "case_id": "2024-25-037",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1902212,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 951106,
+      "hra_received": 317035,
+      "rent_paid": 237776,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 332140,
+      "new": 247690
+    }
+  },
+  {
+    "case_id": "2024-25-038",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1945329,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 327700,
+      "new": 261140
+    }
+  },
+  {
+    "case_id": "2024-25-039",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 1988446,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 269400,
+      "new": 274600
+    }
+  },
+  {
+    "case_id": "2024-25-040",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2031563,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1015781,
+      "hra_received": 338593,
+      "rent_paid": 253945,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 232710,
+      "new": 288050
+    }
+  },
+  {
+    "case_id": "2024-25-041",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2074680,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 427860,
+      "new": 301500
+    }
+  },
+  {
+    "case_id": "2024-25-042",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2117797,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 368510,
+      "new": 314950
+    }
+  },
+  {
+    "case_id": "2024-25-043",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2160914,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1080457,
+      "hra_received": 360152,
+      "rent_paid": 270114,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 272640,
+      "new": 328400
+    }
+  },
+  {
+    "case_id": "2024-25-044",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2204031,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 336660,
+      "new": 341860
+    }
+  },
+  {
+    "case_id": "2024-25-045",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2247148,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 484270,
+      "new": 355310
+    }
+  },
+  {
+    "case_id": "2024-25-046",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2290265,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 1145132,
+      "hra_received": 381710,
+      "rent_paid": 286283,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 379130,
+      "new": 368760
+    }
+  },
+  {
+    "case_id": "2024-25-047",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2333382,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 372860,
+      "new": 382220
+    }
+  },
+  {
+    "case_id": "2024-25-048",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2376499,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 377470,
+      "new": 395670
+    }
+  },
+  {
+    "case_id": "2024-25-049",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2419616,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1209808,
+      "hra_received": 403269,
+      "rent_paid": 302452,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 481460,
+      "new": 409120
+    }
+  },
+  {
+    "case_id": "2024-25-050",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2462733,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 489130,
+      "new": 422570
+    }
+  },
+  {
+    "case_id": "2024-25-051",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2505850,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 430830,
+      "new": 436030
+    }
+  },
+  {
+    "case_id": "2024-25-052",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2548967,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1274483,
+      "hra_received": 424827,
+      "rent_paid": 318620,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 382030,
+      "new": 449480
+    }
+  },
+  {
+    "case_id": "2024-25-053",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2592084,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 589290,
+      "new": 462930
+    }
+  },
+  {
+    "case_id": "2024-25-054",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2635201,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 529940,
+      "new": 476380
+    }
+  },
+  {
+    "case_id": "2024-25-055",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2678318,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 1339159,
+      "hra_received": 446386,
+      "rent_paid": 334789,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 421960,
+      "new": 489840
+    }
+  },
+  {
+    "case_id": "2024-25-056",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2721435,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 498090,
+      "new": 503290
+    }
+  },
+  {
+    "case_id": "2024-25-057",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2764552,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 645700,
+      "new": 516740
+    }
+  },
+  {
+    "case_id": "2024-25-058",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2807669,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1403834,
+      "hra_received": 467944,
+      "rent_paid": 350958,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 528450,
+      "new": 530190
+    }
+  },
+  {
+    "case_id": "2024-25-059",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2850786,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 534290,
+      "new": 543650
+    }
+  },
+  {
+    "case_id": "2024-25-060",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2893903,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 538900,
+      "new": 557100
+    }
+  },
+  {
+    "case_id": "2024-25-061",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2937020,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1468510,
+      "hra_received": 489503,
+      "rent_paid": 367127,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 630780,
+      "new": 570550
+    }
+  },
+  {
+    "case_id": "2024-25-062",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 2980137,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 650560,
+      "new": 584000
+    }
+  },
+  {
+    "case_id": "2024-25-063",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3023254,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 592250,
+      "new": 597450
+    }
+  },
+  {
+    "case_id": "2024-25-064",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3066371,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 1533185,
+      "hra_received": 511061,
+      "rent_paid": 383296,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 531350,
+      "new": 610910
+    }
+  },
+  {
+    "case_id": "2024-25-065",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3109488,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 750720,
+      "new": 624360
+    }
+  },
+  {
+    "case_id": "2024-25-066",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3152605,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 691370,
+      "new": 637810
+    }
+  },
+  {
+    "case_id": "2024-25-067",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3195722,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1597861,
+      "hra_received": 532620,
+      "rent_paid": 399465,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 571280,
+      "new": 651270
+    }
+  },
+  {
+    "case_id": "2024-25-068",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3238839,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 659520,
+      "new": 664720
+    }
+  },
+  {
+    "case_id": "2024-25-069",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3281956,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 807130,
+      "new": 678170
+    }
+  },
+  {
+    "case_id": "2024-25-070",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3325073,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1662536,
+      "hra_received": 554178,
+      "rent_paid": 415634,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 677780,
+      "new": 691620
+    }
+  },
+  {
+    "case_id": "2024-25-071",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3368190,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 695720,
+      "new": 705080
+    }
+  },
+  {
+    "case_id": "2024-25-072",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3411307,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 700330,
+      "new": 718530
+    }
+  },
+  {
+    "case_id": "2024-25-073",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3454424,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 1727212,
+      "hra_received": 575737,
+      "rent_paid": 431803,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 780110,
+      "new": 731980
+    }
+  },
+  {
+    "case_id": "2024-25-074",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3497541,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 811990,
+      "new": 745430
+    }
+  },
+  {
+    "case_id": "2024-25-075",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3540658,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 753690,
+      "new": 758890
+    }
+  },
+  {
+    "case_id": "2024-25-076",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3583775,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1791887,
+      "hra_received": 597295,
+      "rent_paid": 447971,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 680680,
+      "new": 772340
+    }
+  },
+  {
+    "case_id": "2024-25-077",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3626892,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 912150,
+      "new": 785790
+    }
+  },
+  {
+    "case_id": "2024-25-078",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3670009,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 852800,
+      "new": 799240
+    }
+  },
+  {
+    "case_id": "2024-25-079",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3713126,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1856563,
+      "hra_received": 618854,
+      "rent_paid": 464140,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 720610,
+      "new": 812700
+    }
+  },
+  {
+    "case_id": "2024-25-080",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3756243,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 820950,
+      "new": 826150
+    }
+  },
+  {
+    "case_id": "2024-25-081",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3799360,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 968560,
+      "new": 839600
+    }
+  },
+  {
+    "case_id": "2024-25-082",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3842477,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 1921238,
+      "hra_received": 640412,
+      "rent_paid": 480309,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 827100,
+      "new": 853050
+    }
+  },
+  {
+    "case_id": "2024-25-083",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3885594,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 857140,
+      "new": 866500
+    }
+  },
+  {
+    "case_id": "2024-25-084",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3928711,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 861760,
+      "new": 879960
+    }
+  },
+  {
+    "case_id": "2024-25-085",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 3971828,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1985914,
+      "hra_received": 661971,
+      "rent_paid": 496478,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 929430,
+      "new": 893410
+    }
+  },
+  {
+    "case_id": "2024-25-086",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4014945,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 973420,
+      "new": 906860
+    }
+  },
+  {
+    "case_id": "2024-25-087",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4058062,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 915120,
+      "new": 920320
+    }
+  },
+  {
+    "case_id": "2024-25-088",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4101179,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 2050589,
+      "hra_received": 683529,
+      "rent_paid": 512647,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 830000,
+      "new": 933770
+    }
+  },
+  {
+    "case_id": "2024-25-089",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4144296,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 1073580,
+      "new": 947220
+    }
+  },
+  {
+    "case_id": "2024-25-090",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4187413,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 1014230,
+      "new": 960670
+    }
+  },
+  {
+    "case_id": "2024-25-091",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4230530,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 2115265,
+      "hra_received": 705088,
+      "rent_paid": 528816,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 869930,
+      "new": 974130
+    }
+  },
+  {
+    "case_id": "2024-25-092",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4273647,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 982380,
+      "new": 987580
+    }
+  },
+  {
+    "case_id": "2024-25-093",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4316764,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 1129990,
+      "new": 1001030
+    }
+  },
+  {
+    "case_id": "2024-25-094",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4359881,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 2179940,
+      "hra_received": 726646,
+      "rent_paid": 544985,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 976420,
+      "new": 1014480
+    }
+  },
+  {
+    "case_id": "2024-25-095",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4402998,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 1018580,
+      "new": 1027940
+    }
+  },
+  {
+    "case_id": "2024-25-096",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4446115,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 1023190,
+      "new": 1041390
+    }
+  },
+  {
+    "case_id": "2024-25-097",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4489232,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 2244616,
+      "hra_received": 748205,
+      "rent_paid": 561154,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 1078750,
+      "new": 1054840
+    }
+  },
+  {
+    "case_id": "2024-25-098",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4532349,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 1134850,
+      "new": 1068290
+    }
+  },
+  {
+    "case_id": "2024-25-099",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4575466,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 1076550,
+      "new": 1081750
+    }
+  },
+  {
+    "case_id": "2024-25-100",
+    "financial_year": "2024-25",
+    "facts": {
+      "annual_salary": 4618583,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 2309291,
+      "hra_received": 769763,
+      "rent_paid": 577322,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 979320,
+      "new": 1095200
+    }
+  },
+  {
+    "case_id": "2025-26-001",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 350000,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 175000,
+      "hra_received": 58333,
+      "rent_paid": 43750,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 200,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-002",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 393117,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-003",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 436234,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-004",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 479351,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 239675,
+      "hra_received": 79891,
+      "rent_paid": 59918,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-005",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 522468,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-006",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 565585,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-007",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 608702,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 304351,
+      "hra_received": 101450,
+      "rent_paid": 76087,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-008",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 651819,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-009",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 694936,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 38990,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-010",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 738053,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 369026,
+      "hra_received": 123008,
+      "rent_paid": 92256,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 5860,
+      "new": 13680
+    }
+  },
+  {
+    "case_id": "2025-26-011",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 781170,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-012",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 824287,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-013",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 867404,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 433702,
+      "hra_received": 144567,
+      "rent_paid": 108425,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 61330,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-014",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 910521,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 42230,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-015",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 953638,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-016",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 996755,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 498377,
+      "hra_received": 166125,
+      "rent_paid": 124594,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 0,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-017",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1039872,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 108130,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-018",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1082989,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 65100,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-019",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1126106,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 563053,
+      "hra_received": 187684,
+      "rent_paid": 140763,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 21660,
+      "new": 46920
+    }
+  },
+  {
+    "case_id": "2025-26-020",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1169223,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 48200,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-021",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1212340,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 161410,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-022",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1255457,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 627728,
+      "hra_received": 209242,
+      "rent_paid": 156932,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 91790,
+      "new": 0
+    }
+  },
+  {
+    "case_id": "2025-26-023",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1298574,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 71460,
+      "new": 24510
+    }
+  },
+  {
+    "case_id": "2025-26-024",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1341691,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 71070,
+      "new": 69360
+    }
+  },
+  {
+    "case_id": "2025-26-025",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1384808,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 692404,
+      "hra_received": 230801,
+      "rent_paid": 173101,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 182820,
+      "new": 79530
+    }
+  },
+  {
+    "case_id": "2025-26-026",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1427925,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 166270,
+      "new": 86260
+    }
+  },
+  {
+    "case_id": "2025-26-027",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1471042,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 110980,
+      "new": 92980
+    }
+  },
+  {
+    "case_id": "2025-26-028",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1514159,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 757079,
+      "hra_received": 252359,
+      "rent_paid": 189269,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 93730,
+      "new": 99710
+    }
+  },
+  {
+    "case_id": "2025-26-029",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1557276,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 266430,
+      "new": 106440
+    }
+  },
+  {
+    "case_id": "2025-26-030",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1600393,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 207080,
+      "new": 113160
+    }
+  },
+  {
+    "case_id": "2025-26-031",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1643510,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 821755,
+      "hra_received": 273918,
+      "rent_paid": 205438,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 123320,
+      "new": 119890
+    }
+  },
+  {
+    "case_id": "2025-26-032",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1686627,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 175230,
+      "new": 127220
+    }
+  },
+  {
+    "case_id": "2025-26-033",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1729744,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 322840,
+      "new": 136190
+    }
+  },
+  {
+    "case_id": "2025-26-034",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1772861,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 886430,
+      "hra_received": 295476,
+      "rent_paid": 221607,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 229810,
+      "new": 145160
+    }
+  },
+  {
+    "case_id": "2025-26-035",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1815978,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 211430,
+      "new": 154120
+    }
+  },
+  {
+    "case_id": "2025-26-036",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1859095,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 216040,
+      "new": 163090
+    }
+  },
+  {
+    "case_id": "2025-26-037",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1902212,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 951106,
+      "hra_received": 317035,
+      "rent_paid": 237776,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 332140,
+      "new": 172060
+    }
+  },
+  {
+    "case_id": "2025-26-038",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1945329,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 327700,
+      "new": 181030
+    }
+  },
+  {
+    "case_id": "2025-26-039",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 1988446,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 269400,
+      "new": 190000
+    }
+  },
+  {
+    "case_id": "2025-26-040",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2031563,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1015781,
+      "hra_received": 338593,
+      "rent_paid": 253945,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 232710,
+      "new": 198960
+    }
+  },
+  {
+    "case_id": "2025-26-041",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2074680,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 427860,
+      "new": 207930
+    }
+  },
+  {
+    "case_id": "2025-26-042",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2117797,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 368510,
+      "new": 219130
+    }
+  },
+  {
+    "case_id": "2025-26-043",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2160914,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1080457,
+      "hra_received": 360152,
+      "rent_paid": 270114,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 272640,
+      "new": 230340
+    }
+  },
+  {
+    "case_id": "2025-26-044",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2204031,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 336660,
+      "new": 241550
+    }
+  },
+  {
+    "case_id": "2025-26-045",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2247148,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 484270,
+      "new": 252760
+    }
+  },
+  {
+    "case_id": "2025-26-046",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2290265,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 1145132,
+      "hra_received": 381710,
+      "rent_paid": 286283,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 379130,
+      "new": 263970
+    }
+  },
+  {
+    "case_id": "2025-26-047",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2333382,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 372860,
+      "new": 275180
+    }
+  },
+  {
+    "case_id": "2025-26-048",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2376499,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 377470,
+      "new": 286390
+    }
+  },
+  {
+    "case_id": "2025-26-049",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2419616,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1209808,
+      "hra_received": 403269,
+      "rent_paid": 302452,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 481460,
+      "new": 297600
+    }
+  },
+  {
+    "case_id": "2025-26-050",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2462733,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 489130,
+      "new": 308810
+    }
+  },
+  {
+    "case_id": "2025-26-051",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2505850,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 430830,
+      "new": 321630
+    }
+  },
+  {
+    "case_id": "2025-26-052",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2548967,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1274483,
+      "hra_received": 424827,
+      "rent_paid": 318620,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 382030,
+      "new": 335080
+    }
+  },
+  {
+    "case_id": "2025-26-053",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2592084,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 589290,
+      "new": 348530
+    }
+  },
+  {
+    "case_id": "2025-26-054",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2635201,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 529940,
+      "new": 361980
+    }
+  },
+  {
+    "case_id": "2025-26-055",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2678318,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 1339159,
+      "hra_received": 446386,
+      "rent_paid": 334789,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 421960,
+      "new": 375440
+    }
+  },
+  {
+    "case_id": "2025-26-056",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2721435,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 498090,
+      "new": 388890
+    }
+  },
+  {
+    "case_id": "2025-26-057",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2764552,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 645700,
+      "new": 402340
+    }
+  },
+  {
+    "case_id": "2025-26-058",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2807669,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1403834,
+      "hra_received": 467944,
+      "rent_paid": 350958,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 528450,
+      "new": 415790
+    }
+  },
+  {
+    "case_id": "2025-26-059",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2850786,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 534290,
+      "new": 429250
+    }
+  },
+  {
+    "case_id": "2025-26-060",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2893903,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 538900,
+      "new": 442700
+    }
+  },
+  {
+    "case_id": "2025-26-061",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2937020,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1468510,
+      "hra_received": 489503,
+      "rent_paid": 367127,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 630780,
+      "new": 456150
+    }
+  },
+  {
+    "case_id": "2025-26-062",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 2980137,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 650560,
+      "new": 469600
+    }
+  },
+  {
+    "case_id": "2025-26-063",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3023254,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 592250,
+      "new": 483050
+    }
+  },
+  {
+    "case_id": "2025-26-064",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3066371,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 1533185,
+      "hra_received": 511061,
+      "rent_paid": 383296,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 531350,
+      "new": 496510
+    }
+  },
+  {
+    "case_id": "2025-26-065",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3109488,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 750720,
+      "new": 509960
+    }
+  },
+  {
+    "case_id": "2025-26-066",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3152605,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 691370,
+      "new": 523410
+    }
+  },
+  {
+    "case_id": "2025-26-067",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3195722,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1597861,
+      "hra_received": 532620,
+      "rent_paid": 399465,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 571280,
+      "new": 536870
+    }
+  },
+  {
+    "case_id": "2025-26-068",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3238839,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 659520,
+      "new": 550320
+    }
+  },
+  {
+    "case_id": "2025-26-069",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3281956,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 807130,
+      "new": 563770
+    }
+  },
+  {
+    "case_id": "2025-26-070",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3325073,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1662536,
+      "hra_received": 554178,
+      "rent_paid": 415634,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 677780,
+      "new": 577220
+    }
+  },
+  {
+    "case_id": "2025-26-071",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3368190,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 695720,
+      "new": 590680
+    }
+  },
+  {
+    "case_id": "2025-26-072",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3411307,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 700330,
+      "new": 604130
+    }
+  },
+  {
+    "case_id": "2025-26-073",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3454424,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 1727212,
+      "hra_received": 575737,
+      "rent_paid": 431803,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 780110,
+      "new": 617580
+    }
+  },
+  {
+    "case_id": "2025-26-074",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3497541,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 811990,
+      "new": 631030
+    }
+  },
+  {
+    "case_id": "2025-26-075",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3540658,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 753690,
+      "new": 644490
+    }
+  },
+  {
+    "case_id": "2025-26-076",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3583775,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 1791887,
+      "hra_received": 597295,
+      "rent_paid": 447971,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 680680,
+      "new": 657940
+    }
+  },
+  {
+    "case_id": "2025-26-077",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3626892,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 912150,
+      "new": 671390
+    }
+  },
+  {
+    "case_id": "2025-26-078",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3670009,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 852800,
+      "new": 684840
+    }
+  },
+  {
+    "case_id": "2025-26-079",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3713126,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1856563,
+      "hra_received": 618854,
+      "rent_paid": 464140,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 720610,
+      "new": 698300
+    }
+  },
+  {
+    "case_id": "2025-26-080",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3756243,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 820950,
+      "new": 711750
+    }
+  },
+  {
+    "case_id": "2025-26-081",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3799360,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 968560,
+      "new": 725200
+    }
+  },
+  {
+    "case_id": "2025-26-082",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3842477,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 1921238,
+      "hra_received": 640412,
+      "rent_paid": 480309,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 827100,
+      "new": 738650
+    }
+  },
+  {
+    "case_id": "2025-26-083",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3885594,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 857140,
+      "new": 752100
+    }
+  },
+  {
+    "case_id": "2025-26-084",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3928711,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 861760,
+      "new": 765560
+    }
+  },
+  {
+    "case_id": "2025-26-085",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 3971828,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 1985914,
+      "hra_received": 661971,
+      "rent_paid": 496478,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 929430,
+      "new": 779010
+    }
+  },
+  {
+    "case_id": "2025-26-086",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4014945,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 973420,
+      "new": 792460
+    }
+  },
+  {
+    "case_id": "2025-26-087",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4058062,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 915120,
+      "new": 805920
+    }
+  },
+  {
+    "case_id": "2025-26-088",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4101179,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 2050589,
+      "hra_received": 683529,
+      "rent_paid": 512647,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 830000,
+      "new": 819370
+    }
+  },
+  {
+    "case_id": "2025-26-089",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4144296,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 1073580,
+      "new": 832820
+    }
+  },
+  {
+    "case_id": "2025-26-090",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4187413,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 1014230,
+      "new": 846270
+    }
+  },
+  {
+    "case_id": "2025-26-091",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4230530,
+      "age": 25,
+      "resident_individual": false,
+      "basic_salary": 2115265,
+      "hra_received": 705088,
+      "rent_paid": 528816,
+      "metro_city": false,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 869930,
+      "new": 859730
+    }
+  },
+  {
+    "case_id": "2025-26-092",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4273647,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 982380,
+      "new": 873180
+    }
+  },
+  {
+    "case_id": "2025-26-093",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4316764,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 1129990,
+      "new": 886630
+    }
+  },
+  {
+    "case_id": "2025-26-094",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4359881,
+      "age": 60,
+      "resident_individual": true,
+      "basic_salary": 2179940,
+      "hra_received": 726646,
+      "rent_paid": 544985,
+      "metro_city": true,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 976420,
+      "new": 900080
+    }
+  },
+  {
+    "case_id": "2025-26-095",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4402998,
+      "age": 65,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 1018580,
+      "new": 913540
+    }
+  },
+  {
+    "case_id": "2025-26-096",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4446115,
+      "age": 81,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 1023190,
+      "new": 926990
+    }
+  },
+  {
+    "case_id": "2025-26-097",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4489232,
+      "age": 25,
+      "resident_individual": true,
+      "basic_salary": 2244616,
+      "hra_received": 748205,
+      "rent_paid": 561154,
+      "metro_city": false,
+      "section_80c": 0,
+      "section_80ccd_1b": 0,
+      "section_80d_self_family": 0,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 20000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 0
+    },
+    "expected_tax": {
+      "old": 1078750,
+      "new": 940440
+    }
+  },
+  {
+    "case_id": "2025-26-098",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4532349,
+      "age": 35,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 50000,
+      "section_80ccd_1b": 25000,
+      "section_80d_self_family": 15000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 30000,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 100000
+    },
+    "expected_tax": {
+      "old": 1134850,
+      "new": 953890
+    }
+  },
+  {
+    "case_id": "2025-26-099",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4575466,
+      "age": 59,
+      "resident_individual": true,
+      "basic_salary": null,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro_city": null,
+      "section_80c": 150000,
+      "section_80ccd_1b": 50000,
+      "section_80d_self_family": 30000,
+      "self_family_senior_citizen": false,
+      "section_80d_parents": 60000,
+      "parents_senior_citizens": false,
+      "home_loan_interest_self_occupied": 200000
+    },
+    "expected_tax": {
+      "old": 1076550,
+      "new": 967350
+    }
+  },
+  {
+    "case_id": "2025-26-100",
+    "financial_year": "2025-26",
+    "facts": {
+      "annual_salary": 4618583,
+      "age": 60,
+      "resident_individual": false,
+      "basic_salary": 2309291,
+      "hra_received": 769763,
+      "rent_paid": 577322,
+      "metro_city": true,
+      "section_80c": 200000,
+      "section_80ccd_1b": 75000,
+      "section_80d_self_family": 60000,
+      "self_family_senior_citizen": true,
+      "section_80d_parents": 0,
+      "parents_senior_citizens": true,
+      "home_loan_interest_self_occupied": 250000
+    },
+    "expected_tax": {
+      "old": 979320,
+      "new": 980800
+    }
+  }
+]

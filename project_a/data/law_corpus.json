@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ay25-regime-faq",
+    "fy": "2024-25",
+    "title": "Income Tax Department \u2014 New vs Old Regime FAQs",
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/new-tax-vs-old-tax-regime-faqs",
+    "text": "For AY 2025-26, the new tax regime is default but eligible taxpayers may opt for old regime. HRA exemption under section 10(13A) is available in old regime and not available in new regime. The HRA exemption under section 10(13A) is available in the old regime and is not available in the new regime. Chapter VIA deductions such as 80C and 80D are generally not available in the new regime, subject to specified statutory exceptions. Chapter VIA deductions such as 80C and 80D are generally not available in new regime, subject to specified exceptions."
+  },
+  {
+    "id": "ay25-salaried",
+    "fy": "2024-25",
+    "title": "Income Tax Department \u2014 Salaried Individuals AY 2025-26",
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-3",
+    "text": "Income tax slabs for AY 2025-26. New regime individual slabs: up to Rs 3,00,000 nil; Rs 3,00,001 to Rs 7,00,000 5 percent; Rs 7,00,001 to Rs 10,00,000 10 percent; Rs 10,00,001 to Rs 12,00,000 15 percent; Rs 12,00,001 to Rs 15,00,000 20 percent; above Rs 15,00,000 30 percent. Old regime general individual slabs: up to Rs 2,50,000 nil; Rs 2,50,001 to Rs 5,00,000 5 percent; Rs 5,00,001 to Rs 10,00,000 20 percent; above Rs 10,00,000 30 percent. Senior and super senior slabs differ."
+  },
+  {
+    "id": "finance-act-2025",
+    "fy": "2025-26",
+    "title": "Government of India \u2014 Finance Bill 2025",
+    "source_url": "https://www.indiabudget.gov.in/budget2025-26/doc/Finance_Bill.pdf",
+    "text": "For FY 2025-26 new regime slabs: up to Rs 4,00,000 nil; Rs 4,00,001 to Rs 8,00,000 5 percent; Rs 8,00,001 to Rs 12,00,000 10 percent; Rs 12,00,001 to Rs 16,00,000 15 percent; Rs 16,00,001 to Rs 20,00,000 20 percent; Rs 20,00,001 to Rs 24,00,000 25 percent; above Rs 24,00,000 30 percent. Section 87A rebate threshold raised to Rs 12,00,000 and maximum rebate Rs 60,000 for eligible resident individuals; marginal relief applies just above the threshold."
+  },
+  {
+    "id": "hra-conditions",
+    "fy": "all",
+    "title": "Income Tax Department \u2014 HRA and regime FAQ",
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/new-tax-vs-old-tax-regime-faqs",
+    "text": "House Rent Allowance exemption is available under old tax regime and not under new regime. HRA exemption calculation depends on actual HRA received, rent paid less ten percent of salary, and forty percent or fifty percent of salary depending on city classification. Required facts include salary components eligible for HRA and metro status."
+  },
+  {
+    "id": "deductions-reference",
+    "fy": "all",
+    "title": "Income Tax Department \u2014 Deductions on which I can get tax benefit",
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/tax-payer/individual/deductions-on-which-i-get-tax-benefit",
+    "text": "Chapter VI-A deductions are subject to statutory eligibility and limits. Section 80D covers eligible health insurance premiums, medical expenditure and preventive health check-ups for self, family and parents, with higher limits where a covered person is a senior citizen. Employer NPS contribution under section 80CCD(2) has a salary-based cap and is distinct from additional individual NPS contribution under section 80CCD(1B)."
+  },
+  {
+    "id": "fa-2024-standard",
+    "fy": "2024-25",
+    "title": "Government of India \u2014 Finance (No. 2) Bill 2024, amendment to section 16",
+    "source_url": "https://www.indiabudget.gov.in/budget2024-25/doc/Finance_Bill.pdf",
+    "text": "The Finance (No. 2) Bill 2024 proposes to amend section 16(ia): where income tax is computed under section 115BAC(1A), the standard deduction is increased from Rs 50,000 to Rs 75,000, effective 1 April 2025 and applicable to AY 2025-26 and subsequent assessment years. Old-regime standard deduction remains Rs 50,000."
+  }
+]

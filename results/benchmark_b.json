@@ -1,0 +1,306 @@
+{
+  "protocol": "20 seeded corruptions/problem; 20 clean batches; batch-level metrics on synthetic data; not row-level recall",
+  "rows_per_batch": 500,
+  "problems": {
+    "drop_column": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 35.261,
+        "rows_per_second": 14180.0,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.204,
+        "rows_per_second": 80591.2,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 39.643,
+        "rows_per_second": 12612.4,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "rename_column": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 31.799,
+        "rows_per_second": 15723.7,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.07,
+        "rows_per_second": 82376.4,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 38.187,
+        "rows_per_second": 13093.3,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "type_change": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 63.491,
+        "rows_per_second": 7875.1,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 7.225,
+        "rows_per_second": 69201.3,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 70.264,
+        "rows_per_second": 7116.0,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "date_format_switch": {
+      "rules": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 59.89,
+        "rows_per_second": 8348.6,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.922,
+        "rows_per_second": 72237.1,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 65.091,
+        "rows_per_second": 7681.5,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "lat_lon_swapped": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 57.535,
+        "rows_per_second": 8690.3,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.351,
+        "rows_per_second": 78725.3,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 64.074,
+        "rows_per_second": 7803.4,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "exact_duplicates": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 66.676,
+        "rows_per_second": 7498.9,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 7.753,
+        "rows_per_second": 64494.9,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 75.802,
+        "rows_per_second": 6596.1,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "near_duplicates": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 73.025,
+        "rows_per_second": 6847.0,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 8.425,
+        "rows_per_second": 59350.7,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 80.953,
+        "rows_per_second": 6176.5,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "null_spike": {
+      "rules": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 60.169,
+        "rows_per_second": 8310.0,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.79,
+        "rows_per_second": 73639.3,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 64.03,
+        "rows_per_second": 7808.8,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "closed_before_created": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 51.826,
+        "rows_per_second": 9647.7,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.295,
+        "rows_per_second": 79422.4,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 59.798,
+        "rows_per_second": 8361.5,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "zip_borough_mismatch": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 50.674,
+        "rows_per_second": 9867.0,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.187,
+        "rows_per_second": 80817.9,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 56.113,
+        "rows_per_second": 8910.7,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "complaint_descriptor_mismatch": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 49.602,
+        "rows_per_second": 10080.2,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 6.116,
+        "rows_per_second": 81757.5,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 56.937,
+        "rows_per_second": 8781.7,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "status_resolution_conflict": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 78.434,
+        "rows_per_second": 6374.8,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 9.35,
+        "rows_per_second": 53477.7,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 70.408,
+        "rows_per_second": 7101.5,
+        "cost_per_million_rows_usd": 0.0
+      }
+    },
+    "pii_text": {
+      "rules": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 91.289,
+        "rows_per_second": 5477.1,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "statistics": {
+        "batch_detection_rate": 0.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 10.67,
+        "rows_per_second": 46860.1,
+        "cost_per_million_rows_usd": 0.0
+      },
+      "hybrid": {
+        "batch_detection_rate": 1.0,
+        "clean_batch_false_alarm_rate": 0.0,
+        "p50_ms": 100.83,
+        "rows_per_second": 4958.9,
+        "cost_per_million_rows_usd": 0.0
+      }
+    }
+  },
+  "llm_detector": "Not benchmarked: no Gemini API calls. Implement/measure on adjudicated semantic candidates before reporting."
+}
